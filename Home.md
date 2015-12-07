@@ -1,8 +1,14 @@
 Welcome to the our CS360 final project wiki!
 
-Description: Our website is a project management tool for disaster restoration companies. My brother owns a restoration company.
-Explain the purpose of the site and what functionality you implemented. Include a few relevant screenshots showing what the site can do, and write a short paragraph describing each one.
+Description: Our website is a project information tool for disaster restoration companies. My brother owns a restoration company and really wants this tool. It is not so much a project management tool as it is a way for all parties to be on the same page. He, as the project manager, has to communicate between the home owner, insurance agent, claim adjuster, and anyone else that needs to be involved. This communication takes up a lot of his time and our tool will help with this. He will be able to create a project, update any information needed, and send it to everyone involved.  Those involved will have access to the information and the ability to ask questions and see responses.
 
-Database Schema: Describe how data is stored in your database. Show your JSON document structure and explain what it contains.
+The things we implemented include login, register new user, list projects page depending on user, create new project, view specific project, add comment to project, and view comments depending on project. 
+
+few relevant screenshots
+write a short paragraph describing each one.
+
+Database Schema: Our database is fairly simple. We have three main tables: users, projects, comments. 
+
+Describe how data is stored in your database. Show your JSON document structure and explain what it contains.
 
 Future Work: Describe a roadmap for future development, with additional features you could add or changes to the interface.
