@@ -17,7 +17,17 @@ The _users_ collection has the following attributes:
 * email (primary key)
 * first_name
 * last_name
-* password
+* password_hash
+
+{
+  "users":{
+    "_id": ObjectId,
+    "email":String,
+    "first_name":String,
+    "last_name":String,
+    "password_hash":String
+  }
+}
 
 The _projects_ collection has the following attributes:
 * _id (unique, primary key)
@@ -32,12 +42,42 @@ The _projects_ collection has the following attributes:
 * end_date
 * claim
 
+{
+  "projects":{
+    "_id": ObjectId,
+    "user":ObjectId,
+    "user2":String,
+    "user3":String,
+    "owner_name":String,
+    "proj_num":String,
+    "address":String,
+    "carrier":String,
+    "job_type":String,
+    "start_date":String,
+    "end_date":String,
+    "claim":String
+  }
+}
+
 The _comments_ collection has the following attributes:
 * _id (unique)
 * proj_id (associated with _projects_ _id)
 * author
 * date
 * comment
-Describe how data is stored in your database. Show your JSON document structure and explain what it contains.
+
+{
+  "comments":{
+    "_id": ObjectId,
+    "author":String,
+    "date":String,
+    "comment":String
+  }
+}
+
 
 Future Work: Describe a roadmap for future development, with additional features you could add or changes to the interface.
+
+Addition features:
+* Upload documents to a project to share
+* Calendar with deadlines, events
