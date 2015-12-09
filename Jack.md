@@ -16,7 +16,7 @@ This is the project list page. All projects associated with the user will show u
 ![one](https://github.com/naterad/CS360/blob/master/images/one.png)
 This is the project info page. When you click on a project in the project list, this page shows up with all the other information about the project. You can add comments down at the bottom for everyone associated with the project to see and respond to. 
 ![three](https://github.com/naterad/CS360/blob/master/images/three.png)
-This is the create project page. You add all the information for the project and click submit. All the fields are required except for the additional users at the bottom. You can add additional users to so they can view the project upon login. 
+This is the create project page. You add all the information for the project and click submit. All the fields are required except for the additional users at the bottom. You can add additional users too so they can view the project upon login. 
 
 
 
@@ -88,7 +88,6 @@ The _comments_ collection has the following attributes:
 
 
 **Future Work:** 
-Addition features:
 * Status of project. Being able to mark as done or not. 
 * Ability to edit a project once it is made. 
 * Constraints of some of the project details.
@@ -98,3 +97,4 @@ Addition features:
 * Ability to send texts/emails directly from app.
 * Profile page. Ability to edit email preferences, etc.
 * Ability to add infinite additional users to project.
+* Change the name to something better but Jack grew on us. 
