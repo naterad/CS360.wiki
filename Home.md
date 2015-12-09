@@ -17,6 +17,8 @@ This is the project info page. When you click on a project in the project list, 
 ![three](https://github.com/naterad/CS360/blob/master/images/three.png)
 This is the create project page. You add all the information for the project and click submit. All the fields are required except for the additional users at the bottom. You can add additional users to so they can view the project upon login. 
 
+
+
 Database Schema: Our database is fairly simple. We have three main collections: users, projects, comments. 
 
 The _users_ collection has the following attributes:
@@ -83,8 +85,14 @@ The _comments_ collection has the following attributes:
 }
 
 
-Future Work: Describe a roadmap for future development, with additional features you could add or changes to the interface.
 
+Future Work: 
 Addition features:
-* Upload documents to a project to share
-* Calendar with deadlines, events
+* Status of project. Being able to mark as done or not. 
+* Ability to edit a project once it is made. 
+* Constraints of some of the project details.
+* Different user rights. Admin can edit project but non-admin can't.
+* Upload documents to a project to share.
+* Calendar with deadlines, events.
+* Ability to send texts/emails directly from app.
+* Profile page. Ability to edit email preferences, etc.
