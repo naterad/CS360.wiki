@@ -20,7 +20,7 @@ This is the create project page. You add all the information for the project and
 
 
 
-Database Schema: Our database is fairly simple. We have three main collections: users, projects, comments. 
+**Database Schema:** Our database is fairly simple. We have three main collections: users, projects, comments. 
 
 The _users_ collection has the following attributes:
 * _id (unique)
@@ -87,7 +87,7 @@ The _comments_ collection has the following attributes:
 
 
 
-Future Work: 
+**Future Work:** 
 Addition features:
 * Status of project. Being able to mark as done or not. 
 * Ability to edit a project once it is made. 
@@ -97,3 +97,4 @@ Addition features:
 * Calendar with deadlines, events.
 * Ability to send texts/emails directly from app.
 * Profile page. Ability to edit email preferences, etc.
+* Ability to add infinite additional users to project.
