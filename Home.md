@@ -38,9 +38,9 @@ The _users_ collection has the following attributes:
 
 The _projects_ collection has the following attributes:
 * _id (unique, primary key)
-* user (associated with _users_ _id)
-* user2 (associated with _users_ email)
-* user3 (associated with _users_ email)
+* user (associated with _users_ _id): who created the project, project manager
+* user2 (associated with _users_ email): user who can also view the project
+* user3 (associated with _users_ email): user who can also view the project
 * proj_num
 * address
 * carrier
