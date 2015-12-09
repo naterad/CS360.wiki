@@ -2,9 +2,10 @@ Welcome to the our CS360 final project wiki!
 
 Description: Our website is a project information tool for disaster restoration companies. My brother owns a restoration company and really wants this tool. It is not so much a project management tool as it is a way for all parties to be on the same page. He, as the project manager, has to communicate between the home owner, insurance agent, claim adjuster, and anyone else that needs to be involved. This communication takes up a lot of his time and our tool will help with this. He will be able to create a project, update any information needed, and send it to everyone involved.  Those involved will have access to the information and the ability to ask questions and see responses.
 
+We have talked with him multiple times about what he would like in the app and shown him various iterations to get his feedback. For the sake of the class, we scale down some of the usability but the main functionality is there. 
+
 The things we implemented include login, register new user, list projects page depending on user, create new project, view specific project, add comment to project, and view comments depending on project. 
 
-few relevant screenshots
 
 ![two](https://github.com/naterad/CS360/blob/master/images/two.png)
 This is the login page. A user can either log in or click the Sign Up button to sign up.
