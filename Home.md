@@ -5,6 +5,7 @@ Description: Our website is a project information tool for disaster restoration 
 The things we implemented include login, register new user, list projects page depending on user, create new project, view specific project, add comment to project, and view comments depending on project. 
 
 few relevant screenshots
+![one](https://github.com/naterad/CS360/images/one.png)
 write a short paragraph describing each one.
 
 Database Schema: Our database is fairly simple. We have three main tables: users, projects, comments. 
