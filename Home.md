@@ -10,8 +10,34 @@ few relevant screenshots
 ![four](https://github.com/four.png)
 write a short paragraph describing each one.
 
-Database Schema: Our database is fairly simple. We have three main tables: users, projects, comments. 
+Database Schema: Our database is fairly simple. We have three main collections: users, projects, comments. 
 
+The _users_ collection has the following attributes:
+* _id (unique)
+* email (primary key)
+* first_name
+* last_name
+* password
+
+The _projects_ collection has the following attributes:
+* _id (unique, primary key)
+* user (associated with _users_ _id)
+* user2 (associated with _users_ email)
+* user3 (associated with _users_ email)
+* proj_num
+* address
+* carrier
+* job_type
+* start_date
+* end_date
+* claim
+
+The _comments_ collection has the following attributes:
+* _id (unique)
+* proj_id (associated with _projects_ _id)
+* author
+* date
+* comment
 Describe how data is stored in your database. Show your JSON document structure and explain what it contains.
 
 Future Work: Describe a roadmap for future development, with additional features you could add or changes to the interface.
